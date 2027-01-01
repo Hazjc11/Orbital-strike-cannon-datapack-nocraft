@@ -1,3 +1,6 @@
+This is a fork of the Orbital Strike Cannon Datapack, which disables crafting the items from the crafting table
+Used in Solmara SMP - https://solmarashop.org/
+
 ![OSC dp](https://cdn.modrinth.com/data/cached_images/0eb02218886909dc791c335b869109cec971b1ab.png)
 
 
